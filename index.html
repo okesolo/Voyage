@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoyageNest | Explore Premium Travel Experiences</title>
+    <meta
+      name="description"
+      content="VoyageNest is a modern travel agency offering curated destinations, premium packages, and expert planning for unforgettable adventures."
+    />
+    <link rel="stylesheet" href="css/output.css" />
+  </head>
+  <body class="min-h-screen bg-[#fcfcfa] text-stone-gray antialiased">
+    <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="flex items-center gap-3 text-lg font-semibold text-night-sky">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-3xl bg-black text-white">V</span>
+          <span>VoyageNest</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden items-center gap-1 md:flex lg:gap-2">
+          <a href="index.html" class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-night-sky transition hover:bg-slate-200">Home</a>
+          <a href="#destinations" class="rounded-full px-4 py-2 text-sm font-medium text-stone-gray transition hover:bg-slate-100 hover:text-night-sky">Destinations</a>
+          <a href="tours.html" class="rounded-full px-4 py-2 text-sm font-medium text-stone-gray transition hover:bg-slate-100 hover:text-night-sky">Tours</a>
+          <a href="blog.html" class="rounded-full px-4 py-2 text-sm font-medium text-stone-gray transition hover:bg-slate-100 hover:text-night-sky">Blog</a>
+          <a href="gallery.html" class="rounded-full px-4 py-2 text-sm font-medium text-stone-gray transition hover:bg-slate-100 hover:text-night-sky">Gallery</a>
+          <a href="testimonials.html" class="rounded-full px-4 py-2 text-sm font-medium text-stone-gray transition hover:bg-slate-100 hover:text-night-sky">Testimonials</a>
+          <a href="contact.html" class="rounded-full px-4 py-2 text-sm font-medium text-stone-gray transition hover:bg-slate-100 hover:text-night-sky">Contact</a>
+          <a href="#contact" class="ml-2 inline-flex items-center rounded-full bg-voyage-blue px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition hover:bg-[#163d74]">Book Now</a>
+        </nav>
+
+        <details class="md:hidden w-full max-w-40">
+          <summary class="flex cursor-pointer items-center justify-between rounded-full border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-night-sky shadow-sm">
+            Menu
+            <span aria-hidden="true">▾</span>
+          </summary>
+          <div class="mt-3 rounded-3xl border border-slate-200 bg-white p-4 shadow-soft">
+            <a href="index.html" class="block rounded-3xl px-2 py-3 text-sm font-semibold text-night-sky">Home</a>
+            <a href="#destinations" class="mt-1 block rounded-3xl px-2 py-3 text-sm font-medium text-stone-gray transition hover:bg-slate-100">Destinations</a>
+            <a href="tours.html" class="mt-1 block rounded-3xl px-2 py-3 text-sm font-medium text-stone-gray transition hover:bg-slate-100">Tours</a>
+            <a href="blog.html" class="mt-1 block rounded-3xl px-2 py-3 text-sm font-medium text-stone-gray transition hover:bg-slate-100">Blog</a>
+            <a href="gallery.html" class="mt-1 block rounded-3xl px-2 py-3 text-sm font-medium text-stone-gray transition hover:bg-slate-100">Gallery</a>
+            <a href="testimonials.html" class="mt-1 block rounded-3xl px-2 py-3 text-sm font-medium text-stone-gray transition hover:bg-slate-100">Testimonials</a>
+            <a href="contact.html" class="mt-1 block rounded-3xl px-2 py-3 text-sm font-medium text-stone-gray transition hover:bg-slate-100">Contact</a>
+            <a href="#contact" class="mt-4 inline-flex w-full items-center justify-center rounded-full bg-voyage-blue px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#163d74]">Book Now</a>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main id="main-content" class="pb-24">
+      <section class="mx-auto mt-6 max-w-7xl overflow-hidden px-4 sm:px-6 lg:px-8">
+        <div class="relative min-h-[78vh] overflow-hidden rounded-[2rem] bg-slate-900">
+          <img src="assets/Maldives Overwater Villa Luxury Escape 🌴✨.jfif" alt="Luxury overwater villa overlooking a tropical coastline" class="h-full w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-r from-night-sky/90 via-night-sky/70 to-night-sky/25"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-night-sky/75 via-transparent to-transparent"></div>
+
+          <div class="absolute inset-x-0 bottom-0 mx-auto flex max-w-7xl flex-col gap-8 px-4 py-8 sm:px-6 lg:grid lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:px-8 lg:py-12">
+            <div class="max-w-2xl rounded-[2rem] border border-white/20 bg-white/10 p-6 backdrop-blur-xl sm:p-8 lg:p-10">
+              <p class="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold uppercase tracking-widest text-slate-100">Curated travel, beautifully simple</p>
+              <h1 class="mt-6 text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">Discover the world with effortless luxury.</h1>
+              <p class="mt-5 max-w-xl text-lg leading-8 text-slate-200">From bespoke escapes to handpicked adventures, VoyageNest designs unforgettable journeys with premium care and zero friction.</p>
+              <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+                <a href="#packages" class="inline-flex items-center justify-center rounded-full bg-voyage-blue px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#163d74]">View popular packages</a>
+                <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/20">Plan your journey</a>
+              </div>
+            </div>
+
+            <div class="rounded-[2rem] border border-slate-200/80 bg-white/90 p-6 shadow-soft backdrop-blur-xl sm:p-8">
+              <p class="text-sm font-semibold uppercase tracking-widest text-voyage-blue">Start your escape</p>
+              <h2 class="mt-3 text-2xl font-semibold text-night-sky">Plan your next journey in minutes.</h2>
+              <form class="mt-6 space-y-4">
+                <label class="block rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3">
+                  <span class="text-xs font-semibold uppercase tracking-widest text-stone-gray">Destination</span>
+                  <input type="text" placeholder="Where would you like to go?" class="mt-2 w-full bg-transparent text-sm text-night-sky outline-none placeholder:text-slate-400" />
+                </label>
+                <label class="block rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3">
+                  <span class="text-xs font-semibold uppercase tracking-widest text-stone-gray">Travel style</span>
+                  <input type="text" placeholder="Luxury, adventure, or wellness" class="mt-2 w-full bg-transparent text-sm text-night-sky outline-none placeholder:text-slate-400" />
+                </label>
+                <label class="block rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3">
+                  <span class="text-xs font-semibold uppercase tracking-widest text-stone-gray">Dates</span>
+                  <input type="text" placeholder="Select your window" class="mt-2 w-full bg-transparent text-sm text-night-sky outline-none placeholder:text-slate-400" />
+                </label>
+                <button type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-night-sky px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800">Discover available trips</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="destinations" class="mx-auto mt-24 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-widest text-voyage-blue">Featured destinations</p>
+            <h2 class="mt-3 text-3xl font-semibold text-night-sky sm:text-4xl">Travel ideas curated for every mood.</h2>
+          </div>
+          <a href="#packages" class="text-sm font-semibold text-voyage-blue transition hover:text-ocean-teal">Browse all journeys →</a>
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-3">
+          <article class="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="assets/City break, paris.jfif" alt="Paris skyline at sunset" class="h-64 w-full object-cover" />
+            <div class="p-6">
+              <p class="text-sm font-semibold uppercase tracking-widest text-stone-gray">City break</p>
+              <h3 class="mt-3 text-xl font-semibold text-night-sky">Paris, France</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">Elegant escapes with iconic landmarks, culinary moments, and boutique stays.</p>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="assets/Maldives Overwater Villa Luxury Escape 🌴✨.jfif" alt="Tropical beachfront resort" class="h-64 w-full object-cover" />
+            <div class="p-6">
+              <p class="text-sm font-semibold uppercase tracking-widest text-stone-gray">Beach retreat</p>
+              <h3 class="mt-3 text-xl font-semibold text-night-sky">Maldives Coastline</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">Luxury villas, slow island mornings, and water adventures in equal measure.</p>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="assets/Backpacking the Canadian Rockies.jfif" alt="Mountain valley travel destination" class="h-64 w-full object-cover" />
+            <div class="p-6">
+              <p class="text-sm font-semibold uppercase tracking-widest text-stone-gray">Adventure travel</p>
+              <h3 class="mt-3 text-xl font-semibold text-night-sky">Patagonia</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">Wild landscapes, scenic guides, and unforgettable natural escapes.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mx-auto mt-24 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft lg:grid-cols-[0.9fr_1.1fr] lg:p-10">
+          <div class="space-y-4">
+            <p class="text-sm font-semibold uppercase tracking-widest text-voyage-blue">Why VoyageNest</p>
+            <h2 class="text-3xl font-semibold text-night-sky sm:text-4xl">Thoughtful planning that feels calm, refined, and effortless.</h2>
+            <p class="max-w-xl text-base leading-8 text-stone-gray">Every itinerary is created around your pace, preferences, and desired atmosphere, backed by local expertise and dedicated support from start to finish.</p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-[1.5rem] bg-slate-50 p-6">
+              <h3 class="text-lg font-semibold text-night-sky">Local expertise</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">We partner with trusted experts to create authentic, seamless experiences.</p>
+            </div>
+            <div class="rounded-[1.5rem] bg-slate-50 p-6">
+              <h3 class="text-lg font-semibold text-night-sky">Flexible support</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">Your itinerary evolves with you, from arrival to departure and everything in between.</p>
+            </div>
+            <div class="rounded-[1.5rem] bg-slate-50 p-6">
+              <h3 class="text-lg font-semibold text-night-sky">Transparent pricing</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">Clear packages and honest value so booking feels simple and confident.</p>
+            </div>
+            <div class="rounded-[1.5rem] bg-slate-50 p-6">
+              <h3 class="text-lg font-semibold text-night-sky">Curated adventures</h3>
+              <p class="mt-3 text-sm leading-6 text-stone-gray">Handpicked stays, dining, and experiences designed around your travel style.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="packages" class="mx-auto mt-24 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-widest text-voyage-blue">Popular packages</p>
+            <h2 class="mt-3 text-3xl font-semibold text-night-sky sm:text-4xl">Ready-to-book escapes with premium benefits.</h2>
+          </div>
+          <a href="#contact" class="text-sm font-semibold text-voyage-blue transition hover:text-ocean-teal">Book your package →</a>
+        </div>
+
+        <div class="mt-10 grid gap-6 xl:grid-cols-3">
+          <article class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft">
+            <div class="mb-5 flex items-center justify-between gap-3">
+              <span class="rounded-full bg-voyage-blue/10 px-3 py-1 text-xs font-semibold uppercase text-voyage-blue">Luxury stay</span>
+              <span class="text-sm font-semibold text-night-sky">7 days</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-night-sky">Santorini Serenity</h3>
+            <p class="mt-4 text-sm leading-6 text-stone-gray">Elegant accommodation, private transfers, and island cruising for a decadent Greek getaway.</p>
+            <div class="mt-6 flex items-center justify-between">
+              <p class="text-xl font-semibold text-night-sky">$3,250</p>
+              <a href="#contact" class="rounded-full bg-sunset-gold px-5 py-3 text-sm font-semibold text-night-sky transition hover:bg-[#e0a42f]">Book now</a>
+            </div>
+          </article>
+          <article class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft">
+            <div class="mb-5 flex items-center justify-between gap-3">
+              <span class="rounded-full bg-ocean-teal/10 px-3 py-1 text-xs font-semibold uppercase text-ocean-teal">Adventure</span>
+              <span class="text-sm font-semibold text-night-sky">10 days</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-night-sky">Patagonia Expedition</h3>
+            <p class="mt-4 text-sm leading-6 text-stone-gray">Guided hikes, scenic viewpoints, and curated wilderness experiences for active explorers.</p>
+            <div class="mt-6 flex items-center justify-between">
+              <p class="text-xl font-semibold text-night-sky">$4,980</p>
+              <a href="#contact" class="rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-night-sky transition hover:bg-slate-100">Learn more</a>
+            </div>
+          </article>
+          <article class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft">
+            <div class="mb-5 flex items-center justify-between gap-3">
+              <span class="rounded-full bg-warm-sand/80 px-3 py-1 text-xs font-semibold uppercase text-night-sky">Relaxation</span>
+              <span class="text-sm font-semibold text-night-sky">5 days</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-night-sky">Bali Wellness Retreat</h3>
+            <p class="mt-4 text-sm leading-6 text-stone-gray">Spa rituals, private villas, and restorative moments in a serene island setting.</p>
+            <div class="mt-6 flex items-center justify-between">
+              <p class="text-xl font-semibold text-night-sky">$2,750</p>
+              <a href="#contact" class="rounded-full bg-voyage-blue px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#163d74]">Reserve slot</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="reviews" class="mx-auto mt-24 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-widest text-voyage-blue">Customer reviews</p>
+          <h2 class="mt-3 text-3xl font-semibold text-night-sky sm:text-4xl">Travelers love the way we plan their journeys.</h2>
+        </div>
+        <div class="mt-10 grid gap-6 xl:grid-cols-3">
+          <figure class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft">
+            <blockquote class="text-base leading-8 text-stone-gray">“VoyageNest made our honeymoon feel effortless. Every detail was beautifully handled.”</blockquote>
+            <figcaption class="mt-5 text-sm font-semibold text-night-sky">— Sofia & Liam</figcaption>
+          </figure>
+          <figure class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft">
+            <blockquote class="text-base leading-8 text-stone-gray">“The planning felt personal and thoughtful, and the experience exceeded every expectation.”</blockquote>
+            <figcaption class="mt-5 text-sm font-semibold text-night-sky">— The Carter Family</figcaption>
+          </figure>
+          <figure class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft">
+            <blockquote class="text-base leading-8 text-stone-gray">“We felt guided, supported, and cared for every step of the way.”</blockquote>
+            <figcaption class="mt-5 text-sm font-semibold text-night-sky">— Marcus J.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="contact" class="mx-auto mt-24 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[2rem] bg-voyage-blue px-6 py-10 text-white shadow-soft sm:px-10 sm:py-12">
+          <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-widest text-sunset-gold">Stay inspired</p>
+              <h2 class="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Join the VoyageNest newsletter for exclusive travel ideas.</h2>
+              <p class="mt-4 max-w-xl text-sm leading-7 text-slate-100">Get destination guides, seasonal offers, and handpicked inspiration delivered to your inbox.</p>
+            </div>
+            <form class="grid gap-4 sm:grid-cols-[1fr_auto]">
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input type="email" id="newsletter-email" class="rounded-full border border-white/20 bg-white/10 px-5 py-4 text-sm text-white placeholder:text-slate-300 outline-none focus:border-sunset-gold focus:ring-2 focus:ring-sunset-gold/30" placeholder="Enter your email" required />
+              <button type="submit" class="rounded-full bg-sunset-gold px-6 py-4 text-sm font-semibold text-night-sky transition hover:bg-[#e0a42f]">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-[#f8f7f2]">
+      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div class="grid gap-8 sm:grid-cols-2 xl:grid-cols-[1.2fr_0.8fr_0.8fr_0.8fr_1fr]">
+          <div class="sm:col-span-2 xl:col-span-1">
+          <div>
+            <a href="index.html" class="flex items-center gap-3 text-lg font-semibold text-night-sky">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-3xl bg-black text-white">V</span>
+              <span>VoyageNest</span>
+            </a>
+            <p class="mt-4 max-w-sm text-sm leading-7 text-stone-gray">
+              Premium travel planning with seamless logistics, beautiful stays, and thoughtful support for every journey.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">Awards</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">Top Travel Agency</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">2026 Excellence</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold uppercase tracking-[0.22em] text-night-sky">Company</h3>
+            <ul class="mt-4 space-y-3 text-sm text-stone-gray">
+              <li><a href="index.html" class="transition hover:text-voyage-blue">About us</a></li>
+              <li><a href="#destinations" class="transition hover:text-voyage-blue">Destinations</a></li>
+              <li><a href="#packages" class="transition hover:text-voyage-blue">Packages</a></li>
+              <li><a href="blog.html" class="transition hover:text-voyage-blue">Travel journal</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold uppercase tracking-[0.22em] text-night-sky">Support</h3>
+            <ul class="mt-4 space-y-3 text-sm text-stone-gray">
+              <li><a href="#contact" class="transition hover:text-voyage-blue">Contact us</a></li>
+              <li><a href="#contact" class="transition hover:text-voyage-blue">Help center</a></li>
+              <li><a href="#contact" class="transition hover:text-voyage-blue">Trip planning</a></li>
+              <li><a href="testimonials.html" class="transition hover:text-voyage-blue">Traveler reviews</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold uppercase tracking-[0.22em] text-night-sky">Legal</h3>
+            <ul class="mt-4 space-y-3 text-sm text-stone-gray">
+              <li><a href="#" class="transition hover:text-voyage-blue">Privacy policy</a></li>
+              <li><a href="#" class="transition hover:text-voyage-blue">Terms of use</a></li>
+              <li><a href="#" class="transition hover:text-voyage-blue">Cookie settings</a></li>
+              <li><a href="#" class="transition hover:text-voyage-blue">Accessibility</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-semibold uppercase tracking-[0.22em] text-night-sky">Newsletter</h3>
+            <p class="mt-4 text-sm leading-7 text-stone-gray">Get exclusive offers, destination ideas, and travel inspiration.</p>
+            <form class="mt-5 flex flex-col gap-3 sm:flex-row">
+              <label for="footer-email" class="sr-only">Email address</label>
+              <input type="email" id="footer-email" placeholder="Email address" class="w-full rounded-full border border-slate-200 bg-white px-4 py-3 text-sm text-night-sky outline-none placeholder:text-slate-400 focus:border-voyage-blue" />
+              <button type="submit" class="rounded-full bg-voyage-blue px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#163d74]">Subscribe</button>
+            </form>
+
+            <div class="mt-6">
+              <h4 class="text-sm font-semibold uppercase tracking-[0.22em] text-night-sky">Social links</h4>
+              <div class="mt-3 flex flex-wrap gap-3 text-sm text-stone-gray">
+                <a href="#" class="transition hover:text-voyage-blue">Instagram</a>
+                <a href="#" class="transition hover:text-voyage-blue">Pinterest</a>
+                <a href="#" class="transition hover:text-voyage-blue">Facebook</a>
+                <a href="#" class="transition hover:text-voyage-blue">YouTube</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 border-t border-slate-200 pt-8">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <div class="flex flex-wrap gap-3">
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">Visa</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">Mastercard</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">PayPal</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">Apple Pay</span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">IATA Certified</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">ASTA Member</span>
+              <span class="rounded-full bg-white px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-night-sky shadow-sm">Protected Travel</span>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <p class="text-sm text-stone-gray">© 2026 VoyageNest. All rights reserved.</p>
+            <div class="flex flex-wrap gap-3 text-sm text-stone-gray">
+              <span class="rounded-full bg-white px-3 py-2 shadow-sm">Trust badges</span>
+              <span class="rounded-full bg-white px-3 py-2 shadow-sm">Secure booking</span>
+              <span class="rounded-full bg-white px-3 py-2 shadow-sm">4.9/5 traveler rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
